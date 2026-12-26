@@ -1,0 +1,36 @@
+# Main environment for the notebooks. The versions are those that the
+# notebooks in this repository were run with.
+name: hsc-malaria
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - scanpy=1.11.1
+  - anndata=0.10.8
+  - umap-learn=0.5.4
+  - pynndescent=0.5.10
+  - numba=0.57.1
+  - numpy=1.24.4
+  - scipy=1.11.3
+  - pandas=2.1.1
+  - scikit-learn=1.3.2
+  - statsmodels=0.14.0
+  - python-igraph=0.11.8
+  - leidenalg=0.10.1
+  - matplotlib=3.7.3
+  - seaborn=0.13.2
+  - rpy2=3.5.11
+  - nbconvert
+  - ipykernel
+  - pip
+  - r-base=4.3
+  - r-ggplot2=3.4.4
+  - r-ggpubr=0.6.0
+  - r-ggrepel=0.9.4
+  - r-ggh4x=0.2.8
+  - r-dplyr=1.1.4
+  - r-tidyr=1.3.0
+  - r-readr=2.1.5
+  - r-scales=1.2.1
+  - r-tibble=3.2.1
+  - pip:
+      - git+https://github.com/SharonWang/smqpp@064e626660aa3e8c1ff81529b75f501dd22ad202   # version 0.1.3

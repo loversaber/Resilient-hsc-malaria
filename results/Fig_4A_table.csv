@@ -1,0 +1,4 @@
+Biotin Condition,#Cells,Avg genes/cell
+HI_Control,58,7490
+HI_Infected,64,8067
+LO_Infected,43,8520

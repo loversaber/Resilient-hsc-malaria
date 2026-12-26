@@ -1,0 +1,4 @@
+# large intermediate objects, rebuilt by the notebooks
+work/
+.ipynb_checkpoints/
+__pycache__/
