@@ -58,10 +58,12 @@ data/          cell metadata, gene lists, and the results of the external steps
 results/       tables that the notebooks write
 figures/       figures that the notebooks write
 envs/          the software environment
+archive/       earlier working version of the code
 work/          large intermediate objects, not tracked by git
 ```
 
-`Fig4_organised_v3.ipynb` is an earlier working version. The numbered notebooks
+`archive/Fig4_organised_v3.ipynb` is an earlier working version and does not run
+from top to bottom. The numbered notebooks
 replace it for the panels that they cover.
 
 ## How to run
