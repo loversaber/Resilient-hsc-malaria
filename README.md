@@ -26,18 +26,34 @@ Inputs are in `data/`, output tables in `results/` and plots in `figures/`.
 
 ## How to run
 
+You need git and conda (or mamba).
+
+**1. Get the code and install the environment**
+
 ```
+git clone https://github.com/loversaber/Resilient-hsc-malaria.git
+cd Resilient-hsc-malaria
 conda env create -f envs/analysis.yml
 conda activate hsc-malaria
-export HSC_COUNT_DIR=/path/to/counts           # holds fcounts/fcounts.txt
-export HSC_FEATURE_TABLE=/path/to/feature.tsv  # gene id, gene name, gene type
+```
 
+**2. Download the counts from GEO** (7 MB)
+
+```
+mkdir -p work/counts/fcounts
+curl -L https://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297047/suppl/GSE297047_fcounts.txt.gz \
+    | gunzip > work/counts/fcounts/fcounts.txt
+```
+
+**3. Run the notebooks in order**
+
+```
 for n in notebooks/0*.ipynb; do
     jupyter nbconvert --to notebook --execute --inplace "$n"
 done
 ```
 
-Run 01 and 02 first. The others can run in any order.
+Notebooks 03 to 06 only need the output of 01 and 02.
 
 Three steps run outside the notebooks, and their results are already in `data/`:
 hscScore (`scripts/hscscore_calculate.py`), scFEA and its likelihood ratio test
