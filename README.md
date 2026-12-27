@@ -43,6 +43,7 @@ conda activate hsc-malaria
 mkdir -p work/counts/fcounts
 curl -L https://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297047/suppl/GSE297047_fcounts.txt.gz \
     | gunzip > work/counts/fcounts/fcounts.txt
+cp data/fcounts.txt.summary work/counts/fcounts/
 ```
 
 **3. Run the notebooks in order**
