@@ -1,0 +1,152 @@
+M_id,p_val,p_val_adj,M_name,C_in,C_in_name,C_out,C_out_name,Supermodule_id,SM_anno,cohens_d
+M_88,0.0057220451636892,0.86402881971708,Histidine_in_Histidine,Histidine_in,C00000,Histidine,C00135,12,Transporters,-0.48150994796709395
+M_171,0.0118224564902434,1.0,dCDP_dCMP,dCDP,C00705,dCMP,C00239,21,Pyrimidine_synthesis,-0.4309905257955408
+M_13,0.0133829840761321,1.0,Malate_Oxaloacetate,Malate,C00149,Oxaloacetate,C00036,1,Glycolysis_TCA_cycle,-0.4245413816250977
+M_56,0.0134094758061467,1.0,Isoleucine_Acetyl-CoA,Isoleucine,C00407,Acetyl-CoA,C00024,9,BCAA_metabolism,-0.4334256825567768
+M_54,0.0141088814014483,1.0,Valine_Succinyl-CoA,Valine,C00183,Succinyl-CoA,C00091,9,BCAA_metabolism,-0.4290288835964413
+M_161,0.0154198700479603,1.0,dCDP_dCTP,dCDP,C00705,dCTP,C00458,21,Pyrimidine_synthesis,0.420860507252889
+M_112,0.0163017199337608,1.0,UDP-N-acetylglucosamine_CMP-N-acetylneuraminate,UDP-N-acetylglucosamine,C00043,CMP-N-acetylneuraminate,C00128,15,Glycosaminoglycan_synthesis,-0.41443477817590546
+M_29,0.0167539253084488,1.0,Cysteine_Pyruvate,Cysteine,C00097,Pyruvate,C00022,2,Serine_metabolism,-0.4050600690143272
+M_53,0.0175293617102563,1.0,Leucine_Acetyl-CoA,Leucine,C00123,Acetyl-CoA,C00024,9,BCAA_metabolism,-0.3955781610144793
+M_32,0.0178642712791319,1.0,Threonine_Propanoyl-CoA,Threonine,C00188,Propanoyl-CoA,C00100,2,Serine_metabolism,-0.40700508274042846
+M_2,0.0181591455530926,1.0,G6P_G3P,G6P,C00668,G3P,C00118,1,Glycolysis_TCA_cycle,-0.4067978516327367
+M_40,0.0182273695459814,1.0,Aspartate_Oxaloacetate,Aspartate,C00049,Oxaloacetate,C00036,5,Aspartate_metabolism,-0.4040274938268477
+M_4,0.0187673692264831,1.0,3PD_Pyruvate,3PD,C00197,Pyruvate,C00022,1,Glycolysis_TCA_cycle,-0.4112010193888708
+M_116,0.0188657180264488,1.0,"(E,E)-Farnesyl-PP_Ubiquinone","(E,E)-Farnesyl-PP",C00448,Ubiquinone,C00399,16,N_linked_Glycan_synthesis,-0.40295395377808957
+M_8,0.019315039226763,1.0,Citrate_2OG,Citrate,C00158,2OG,C00026,1,Glycolysis_TCA_cycle,-0.4009912923103319
+M_108,0.0193201480161855,1.0,Glucose-6-phosphate_Glucose-1-phosphate,Glucose-6-phosphate,C00668,Glucose-1-phosphate,C00103,13,Hyaluronic_acid_synthesis,-0.4050261960855009
+M_123,0.0196188009534553,1.0,(GlcNAc)4 (Man)3 (Asn)1_(GlcNAc)7 (Man)3 (Asn)1,(GlcNAc)4 (Man)3 (Asn)1,G00015,(GlcNAc)7 (Man)3 (Asn)1,G00022,16,N_linked_Glycan_synthesis,-0.38777727620537494
+M_16,0.0200990522175745,1.0,Serine_Pyruvate,Serine,C00065,Pyruvate,C00022,2,Serine_metabolism,-0.39837660630774335
+M_34,0.0207660353617839,1.0,Acetyl-CoA_Fatty Acid,Acetyl-CoA,C00024,Fatty Acid,CC0001,4,Fatty_acid_metabolism,0.4011016661958143
+M_7,0.0219346521541819,1.0,Acetyl-CoA+Oxaloacetate_Citrate,Acetyl-CoA+Oxaloacetate,C00024+C00036,Citrate,C00158,1,Glycolysis_TCA_cycle,-0.39453385755125797
+M_145,0.0224329371768362,1.0,XMP_Xanthine,XMP,C00655,Xanthine,C00385,20,Purine_synthesis,-0.4006126443106019
+M_92,0.0226721272536395,1.0,Glutamine_in_Glutamine,Glutamine_in,C00000,Glutamine,C00064,12,Transporters,-0.3917931674738222
+M_142,0.0227862301394838,1.0,Deoxyadenosine_Hypoxanthine,Deoxyadenosine,C00559,Hypoxanthine,C00262,20,Purine_synthesis,-0.38502575186952354
+M_10,0.0238868035742671,1.0,Succinyl-CoA_Succinate,Succinyl-CoA,C00091,Succinate,C00042,1,Glycolysis_TCA_cycle,-0.3885737364793711
+M_23,0.0239940089874369,1.0,Glycine_Glutathione,Glycine,C00037,Glutathione,C00051,2,Serine_metabolism,-0.3880228467829501
+M_11,0.0245737360086994,1.0,Succinate_Fumarate,Succinate,C00042,Fumarate,C00122,1,Glycolysis_TCA_cycle,-0.38594399912242083
+M_69,0.0251679892815191,1.0,Putresine_Spermine,Putresine,C00134,Spermine,C00750,11,Spermine_metabolism,-0.37116237526664064
+M_12,0.0254632787477895,1.0,Fumarate_Malate,Fumarate,C00122,Malate,C00149,1,Glycolysis_TCA_cycle,-0.38510413005599364
+M_68,0.0261433782103076,1.0,Proline_Glyoxylate + pyruvate,Proline,C00148,Glyoxylate + pyruvate,C00048+C00022,10,Urea_cycle,-0.3790837835359831
+M_61,0.026480017464477,1.0,Putrescine_GABA,Putrescine,C00134,GABA,C00334,10,Urea_cycle,-0.3724808502719023
+M_93,0.026522507647491,1.0,GABA_in_GABA,GABA_in,C00000,GABA,C00334,12,Transporters,-0.3902302167695256
+M_137,0.0275377545501428,1.0,IMP_XMP,IMP,C00130,XMP,C00655,20,Purine_synthesis,-0.376424654090685
+M_139,0.0276014124632558,1.0,AMP_Adenine,AMP,C00020,Adenine,C00147,20,Purine_synthesis,-0.3811198051748737
+M_119,0.029244027844249,1.0,Dolichyl phosphate_(GlcNAc)4 (Man)3 (Asn)1,Dolichyl phosphate,C00110,(GlcNAc)4 (Man)3 (Asn)1,G00015,16,N_linked_Glycan_synthesis,-0.37115111991140753
+M_70,0.0292942666439447,1.0,Methionine_Spermine,Methionine,C00073,Spermine,C00750,11,Spermine_metabolism,-0.3777990961023617
+M_5,0.0293473476290886,1.0,Pyruvate_Acetyl-Coa,Pyruvate,C00022,Acetyl-Coa,C00024,1,Glycolysis_TCA_cycle,-0.37368977977604567
+M_170,0.0294522482666054,1.0,XMP_GMP,XMP,C00655,GMP,C00144,20,Purine_synthesis,-0.38005706102841624
+M_19,0.0297417621649233,1.0,Glycine_Creatine,Glycine,C00037,Creatine,C00300,2,Serine_metabolism,-0.3772364661883396
+M_98,0.0300804702353767,1.0,Leucine_in_Leucine,Leucine_in,C00000,Leucine,C00123,12,Transporters,-0.36694012525448627
+M_113,0.0311500529579321,1.0,"Acetyl-CoA_(E,E)-Farnesyl-PP",Acetyl-CoA,C00024,"(E,E)-Farnesyl-PP",C00448,16,N_linked_Glycan_synthesis,-0.36917375738520525
+M_57,0.0337046979602437,1.0,Tyrosine_Fumarate,Tyrosine,C00082,Fumarate,C00122,9,BCAA_metabolism,-0.37008877712022425
+M_151,0.033784406036075,1.0,Orotidylic acid_UMP,Orotidylic acid,C01103,UMP,C00105,21,Pyrimidine_synthesis,-0.36266965840672744
+M_129,0.0338824272245931,1.0,Protein serine_(Gal)2 (GlcA)1 (Xyl)1 (Ser)1,Protein serine,C02189,(Gal)2 (GlcA)1 (Xyl)1 (Ser)1,G00157,18,Sialic_acid_synthesis,-0.36344156934333804
+M_115,0.0359256151430108,1.0,"(E,E)-Farnesyl-PP_Farnesal","(E,E)-Farnesyl-PP",C00448,Farnesal,C03461,16,N_linked_Glycan_synthesis,-0.36435276035309544
+M_136,0.0361470888757968,1.0,IMP_AMP,IMP,C00130,AMP,C00020,20,Purine_synthesis,-0.3499151556301443
+M_27,0.037394396411808,1.0,Serine_2-Aminoacrylate,Serine,C00065,2-Aminoacrylate,C02218,2,Serine_metabolism,-0.3607379715256964
+M_66,0.0385859275596786,1.0,Citruline + Aspartate_Argininosuccinate,Citruline + Aspartate,C00327+C00049,Argininosuccinate,C03406,10,Urea_cycle,-0.3544419745407261
+M_79,0.0389475322097724,1.0,serine_in_serine,serine_in,C00000,serine,C00065,12,Transporters,-0.35273129195104513
+M_148,0.0395784411310194,1.0,XMP_Guanine,XMP,C00655,Guanine,C00242,20,Purine_synthesis,-0.350413524570323
+M_162,0.039626369025286,1.0,dUMP_Deoxyuridine,dUMP,C00365,Deoxyuridine,C00526,21,Pyrimidine_synthesis,-0.3598910397397468
+M_62,0.0403481880245759,1.0,Ornithine_Putrescine,Ornithine,C00077,Putrescine,C00134,10,Urea_cycle,-0.3485386319353271
+M_100,0.0405223861967042,1.0,Arginine_Arginine,Arginine,C00000,Arginine,C00062,12,Transporters,-0.3462636336196962
+M_140,0.040690541191442,1.0,ADP_Deoxyadenosine,ADP,C00008,Deoxyadenosine,C00559,20,Purine_synthesis,-0.35437242985875356
+M_55,0.042084652834148,1.0,Isoleucine_Succinyl-CoA,Isoleucine,C00407,Succinyl-CoA,C00091,9,BCAA_metabolism,0.3227884500825197
+M_158,0.0421716685134464,1.0,dCDP_Deoxycytidine,dCDP,C00705,Deoxycytidine,C00881,21,Pyrimidine_synthesis,-0.35569191203227524
+M_133,0.0422291910517396,1.0,PRPP+Glutamine_IMP,PRPP+Glutamine,C00119+C00064,IMP,C00130,20,Purine_synthesis,0.3395912317841853
+M_80,0.0422430549970906,1.0,Cysteine_in_Cysteine,Cysteine_in,C00000,Cysteine,C00097,12,Transporters,-0.3474239801371978
+M_45,0.0427253632542473,1.0,Pyrimidine_B-Alanine,Pyrimidine,CC0002,B-Alanine,C00099,6,Beta_Alanine_metabolism,-0.3524889375661134
+M_35,0.0427810275494354,1.0,Fatty Acid_Acetyl-CoA,Fatty Acid,CC0001,Acetyl-CoA,C00024,4,Fatty_acid_metabolism,-0.3334681142140216
+M_76,0.0428802866125525,1.0,Malate_in_Malate,Malate_in,C00000,Malate,C00149,12,Transporters,-0.34289533671265476
+M_25,0.044125654175397,1.0,Glutathione_glutamate,Glutathione,C00051,glutamate,C00025,2,Serine_metabolism,0.33902674270922856
+M_141,0.0454232096922514,1.0,Deoxyadenosine_Adenine,Deoxyadenosine,C00559,Adenine,C00147,20,Purine_synthesis,-0.3359285865276155
+M_150,0.0457311360918453,1.0,PRPP_UMP,PRPP,C00119,UMP,C00105,21,Pyrimidine_synthesis,-0.3470899090757503
+M_169,0.0464158489267506,1.0,Cholesterol_ Steroid_hormone,Cholesterol,C00187, Steroid_hormone,CC0003,22,Steroid_hormone_synthesis,0.3355352530621124
+M_120,0.046710625517344,1.0,(Glc)3 (GlcNAc)2 (Man)9 (PP-Dol)1+Protein asparagine_(Glc)3 (GlcNAc)2 (Man)9 (Asn)1,(Glc)3 (GlcNAc)2 (Man)9 (PP-Dol)1+Protein asparagine,G00008+C03021,(Glc)3 (GlcNAc)2 (Man)9 (Asn)1,G00009,16,N_linked_Glycan_synthesis,-0.33640798788385057
+M_60,0.0490385985956192,1.0,lysine_Acetyl-CoA,lysine,C00047,Acetyl-CoA,C00024,9,BCAA_metabolism,0.32832423209444417
+M_74,0.0498738111838029,1.0,2OG_in_2OG,2OG_in,C00000,2OG,C00026,12,Transporters,-0.3275898668532297
+M_160,0.0510991072263495,1.0,dCDP_dUMP,dCDP,C00705,dUMP,C00365,21,Pyrimidine_synthesis,-0.3411354858322559
+M_47,0.0514599957542891,1.0,Propanoyl-CoA_Acetyl-CoA,Propanoyl-CoA,C00100,Acetyl-CoA,C00024,7,Propionyl_CoA_metabolism,-0.32671704795435963
+M_89,0.0527842275885959,1.0,B-Alanine_in_B-Alanine,B-Alanine_in,C00000,B-Alanine,C00099,12,Transporters,-0.335106338663444
+M_46,0.0550653256793291,1.0,Propanoyl-CoA_Succinate,Propanoyl-CoA,C00100,Succinate,C00042,7,Propionyl_CoA_metabolism,-0.3340256362835938
+M_154,0.0550938613817278,1.0,Uracil_B-Alanine,Uracil,C00106,B-Alanine,C00099,21,Pyrimidine_synthesis,0.33566633643246874
+M_134,0.0558109211282129,1.0,5-Phosphoribosylamine_AICAR,5-Phosphoribosylamine,C03090,AICAR,C04677,20,Purine_synthesis,-0.33323308617953107
+M_33,0.0566789172859019,1.0,G3P_PRPP,G3P,C00118,PRPP,C00119,3,Pentose_phosphate_pathway,0.30540913362960825
+M_114,0.0576097267322813,1.0,"(E,E)-Farnesyl-PP_Geranylgeranyl-PP","(E,E)-Farnesyl-PP",C00448,Geranylgeranyl-PP,C00353,16,N_linked_Glycan_synthesis,-0.32280262047152636
+M_163,0.06119760283921,1.0,dUMP_dTMP,dUMP,C00365,dTMP,C00364,21,Pyrimidine_synthesis,-0.32051646652444077
+M_9,0.0662466228866395,1.0,2OG_Succinyl-CoA,2OG,C00026,Succinyl-CoA,C00091,1,Glycolysis_TCA_cycle,-0.30736301274712574
+M_18,0.066830441182838,1.0,Serine_Glycine,Serine,C00065,Glycine,C00037,2,Serine_metabolism,-0.32056530172819736
+M_84,0.0679504569596914,1.0,Threonine_in_Threonine,Threonine_in,C00000,Threonine,C00188,12,Transporters,0.30770764406338713
+M_95,0.07123888887895,1.0,phenylalanine_in_phenylalanine,phenylalanine_in,C00000,phenylalanine,C00079,12,Transporters,0.30690661812829034
+M_36,0.0742396312685863,1.0,Aspartate_Pyrimidine,Aspartate,C00049,Pyrimidine,CC0002,5,Aspartate_metabolism,-0.31174029330289116
+M_121,0.0749666727886274,1.0,(Glc)3 (GlcNAc)2 (Man)9 (Asn)1_(GlcNAc)4 (Man)3 (Asn)1,(Glc)3 (GlcNAc)2 (Man)9 (Asn)1,G00009,(GlcNAc)4 (Man)3 (Asn)1,G00015,16,N_linked_Glycan_synthesis,-0.30000742273466396
+M_73,0.0754902806166182,1.0,Citrate_in_Citrate,Citrate_in,C00000,Citrate,C00158,12,Transporters,-0.3037137850002838
+M_15,0.0762208211251823,1.0,3PD_Serine,3PD,C00197,Serine,C00065,2,Serine_metabolism,-0.3077028838756187
+M_155,0.0785212617287893,1.0,UTP_CDP,UTP,C00075,CDP,C00112,21,Pyrimidine_synthesis,-0.3044545596651068
+M_39,0.0793716504502034,1.0,Aspartate_Fumarate,Aspartate,C00049,Fumarate,C00122,5,Aspartate_metabolism,-0.30030948329953244
+M_75,0.0808284892712906,1.0,Succinate_in_Succinate,Succinate_in,C00000,Succinate,C00042,12,Transporters,-0.2951458531910342
+M_138,0.0808472285168032,1.0,AMP_Deoxyadenosine,AMP,C00020,Deoxyadenosine,C00559,20,Purine_synthesis,0.2910410800208612
+M_157,0.0847936118425182,1.0,CDP_dCDP,CDP,C00112,dCDP,C00705,21,Pyrimidine_synthesis,-0.2917911641482444
+M_1,0.0857521379354699,1.0,Glucose_G6P,Glucose,C00267,G6P,C00668,1,Glycolysis_TCA_cycle,-0.287979036780419
+M_125,0.0859015837960183,1.0,Dolichyl phosphate D-mannose+Protein serine_(Gal)1 (GlcNAc)1 (Man)1 (Ser/Thr)1,Dolichyl phosphate D-mannose+Protein serine,C03862+C02189,(Gal)1 (GlcNAc)1 (Man)1 (Ser/Thr)1,G13084,17,O_linked_Glycan_synthesis,-0.2906201666600009
+M_91,0.099626366365646,1.0,glutamate_in_glutamate,glutamate_in,C00000,glutamate,C00025,12,Transporters,0.26876337743247847
+M_71,0.0996964774036759,1.0,Glucose_in_Glucose,Glucose_in,C00000,Glucose,C00267,12,Transporters,-0.27483228179943336
+M_168,0.102834444936469,1.0,Cholesterol_Chenodeoxycholate,Cholesterol,C00187,Chenodeoxycholate,C02528,22,Steroid_hormone_synthesis,0.2769425542307552
+M_26,0.10711811711923,1.0,Glutamate + Cysteine_Glutathione,Glutamate + Cysteine,C00025+C00097,Glutathione,C00051,2,Serine_metabolism,-0.2781534406521057
+M_101,0.114370469488686,1.0,Citrulline_in_Citrulline,Citrulline_in,C00000,Citrulline,C00327,12,Transporters,-0.264615818960021
+M_52,0.116860600182203,1.0,Histidine_glutamate,Histidine,C00135,glutamate,C00025,8,Glutamate_metabolism,0.2432082364246718
+M_167,0.131417450477225,1.0,"(E,E)-Farnesyl-PP_Cholesterol","(E,E)-Farnesyl-PP",C00448,Cholesterol,C00187,22,Steroid_hormone_synthesis,-0.25884085943431057
+M_94,0.137424542742126,1.0,Tyrosine_in_Tyrosine,Tyrosine_in,C00000,Tyrosine,C00082,12,Transporters,0.2509757838632265
+M_105,0.139802098073911,1.0,Fatty Acid_in_Fatty Acid,Fatty Acid_in,C00000,Fatty Acid,CC0001,12,Transporters,0.24469590952698592
+M_109,0.140277276551113,1.0,Glucose-1-phosphate_UDP-glucuronic acid,Glucose-1-phosphate,C00103,UDP-glucuronic acid,C00167,13,Hyaluronic_acid_synthesis,-0.24986029256863063
+M_44,0.143580147498833,1.0,B-Alanine_Acetyl-CoA,B-Alanine,C00099,Acetyl-CoA,C00024,6,Beta_Alanine_metabolism,0.2462263717540406
+M_21,0.150199645973312,1.0,Choline_Glycine,Choline,C00114,Glycine,C00037,2,Serine_metabolism,-0.2423212130643883
+M_111,0.156949077362915,1.0,Glucose-1-phosphate_Glycogen,Glucose-1-phosphate,C00103,Glycogen,C00182,14,Glycogen_synthesis,-0.2342983127767768
+M_156,0.169103939614976,1.0,CDP_Cytidine,CDP,C00112,Cytidine,C00475,21,Pyrimidine_synthesis,-0.22767470472882304
+M_117,0.179143540310311,1.0,"(E,E)-Farnesyl-PP_Dolichyl phosphate","(E,E)-Farnesyl-PP",C00448,Dolichyl phosphate,C00110,16,N_linked_Glycan_synthesis,-0.2283402960501107
+M_90,0.182427277384183,1.0,Propanoyl-CoA_in_Propanoyl-CoA,Propanoyl-CoA_in,C00000,Propanoyl-CoA,C00100,12,Transporters,0.22308327462086272
+M_14,0.195456192612028,1.0,Pyruvate_Oxaloacetate,Pyruvate,C00022,Oxaloacetate,C00036,1,Glycolysis_TCA_cycle,-0.21985962722020763
+M_146,0.20000970474891,1.0,Xanthine_Uric acid,Xanthine,C00385,Uric acid,C00366,20,Purine_synthesis,0.21381118337030705
+M_144,0.211880626938023,1.0,Hypoxanthine_Xanthine,Hypoxanthine,C00262,Xanthine,C00385,20,Purine_synthesis,0.20787902349587398
+M_30,0.216583940344534,1.0,Methionine_Cysteine,Methionine,C00073,Cysteine,C00097,2,Serine_metabolism,0.2041881624089236
+M_132,0.23885612846694,1.0,(Gal)2 (GlcA)1 (Xyl)1 (Ser)1_(Gal)2 (GlcA)2 (GlcNAc)2 (Xyl)1 (Ser)1,(Gal)2 (GlcA)1 (Xyl)1 (Ser)1,G00157,(Gal)2 (GlcA)2 (GlcNAc)2 (Xyl)1 (Ser)1,G00164,19,Glycan_synthesis,-0.20004706055330523
+M_42,0.247465424690905,1.0,Spermine_B-Alanine,Spermine,C00750,B-Alanine,C00099,6,Beta_Alanine_metabolism,-0.1927322356818053
+M_37,0.247593556507871,1.0,Aspartate_Aspartate-OUT,Aspartate,C00049,Aspartate-OUT,C00000,5,Aspartate_metabolism,-0.20061580579481889
+M_72,0.25596447069817,1.0,Acetyl-CoA_in_Acetyl-CoA,Acetyl-CoA_in,C00000,Acetyl-CoA,C00024,12,Transporters,-0.1932139021662976
+M_41,0.260014665012641,1.0,Aspartate_B-Alanine,Aspartate,C00049,B-Alanine,C00099,6,Beta_Alanine_metabolism,0.16981921907949762
+M_6,0.276244773050666,1.0,Pyruvate_Lactate,Pyruvate,C00022,Lactate,C00256,1,Glycolysis_TCA_cycle,0.18119708693513703
+M_103,0.326694099024401,1.0,Proline_in_Proline,Proline_in,C00000,Proline,C00148,12,Transporters,0.16198804970918335
+M_24,0.337025409217197,1.0,Glutathione_Glycine + Cysteine,Glutathione,C00051,Glycine + Cysteine,C00037+C00097,2,Serine_metabolism,-0.16084393086028695
+M_85,0.357616820888388,1.0,Aspartate_in_Aspartate,Aspartate_in,C00000,Aspartate,C00049,12,Transporters,-0.16202856267601504
+M_135,0.377699936880579,1.0,AICAR_IMP,AICAR,C04677,IMP,C00130,20,Purine_synthesis,0.14576753559092362
+M_99,0.380825828479693,1.0,Lysine_in_Lysine,Lysine_in,C00000,Lysine,C00047,12,Transporters,-0.14796706341707827
+M_17,0.42633101149095,1.0,Serine_Cysteine,Serine,C00065,Cysteine,C00097,2,Serine_metabolism,0.13023778688568569
+M_87,0.445360417250134,1.0,Pyrimidine_in_Pyrimidine,Pyrimidine_in,C00000,Pyrimidine,CC0002,12,Transporters,-0.12752764264376515
+M_63,0.451521634370827,1.0,Arginine_Ornithine,Arginine,C00062,Ornithine,C00077,10,Urea_cycle,-0.13074896192560234
+M_164,0.456586383779457,1.0,dTMP_Succinyl-CoA,dTMP,C00364,Succinyl-CoA,C00091,21,Pyrimidine_synthesis,-0.12350104073610249
+M_147,0.482116755919946,1.0,Xanthine_Guanine,Xanthine,C00385,Guanine,C00242,20,Purine_synthesis,0.11588728649941044
+M_50,0.513959035867454,1.0,GABA_Succinate,GABA,C00334,Succinate,C00042,8,Glutamate_metabolism,0.10755832384307214
+M_127,0.531403694249483,1.0,(Gal)1 (GlcNAc)1 (Man)1 (Ser/Thr)1_(Gal)1 (GlcA)1 (GlcNAc)1 (Man)1 (S)1 (Ser/Thr)1,(Gal)1 (GlcNAc)1 (Man)1 (Ser/Thr)1,G13084,(Gal)1 (GlcA)1 (GlcNAc)1 (Man)1 (S)1 (Ser/Thr)1,G13088,17,O_linked_Glycan_synthesis,0.10392164971844725
+M_153,0.575057718482648,1.0,UMP_CDP,UMP,C00105,CDP,C00112,21,Pyrimidine_synthesis,-0.09259211896692812
+M_102,0.605453017559462,1.0,Ornithine_in_Ornithine,Ornithine_in,C00000,Ornithine,C00077,12,Transporters,0.08374729892171748
+M_58,0.665022486464382,1.0,Tyrosine_Tyrosine-OUT,Tyrosine,C00082,Tyrosine-OUT,C00000,9,BCAA_metabolism,0.07150943594127056
+M_143,0.675083302829207,1.0,IMP_Hypoxanthine,IMP,C00130,Hypoxanthine,C00262,20,Purine_synthesis,0.0692440294599643
+M_31,0.678639632364366,1.0,Methionine_Methionine-OUT,Methionine,C00073,Methionine-OUT,C00000,2,Serine_metabolism,-0.06867859207641068
+M_152,0.694064641961921,1.0,UMP_B-Alanine,UMP,C00105,B-Alanine,C00099,21,Pyrimidine_synthesis,-0.06554186993538443
+M_166,0.702779175581463,1.0,Thymine_Succinyl-CoA,Thymine,C00178,Succinyl-CoA,C00091,21,Pyrimidine_synthesis,0.06296800021340108
+M_122,0.703030646901479,1.0,(GlcNAc)4 (Man)3 (Asn)1_(Gal)2 (GlcNAc)4 (LFuc)1 (Man)3 (Neu5Ac)2 (Asn)1,(GlcNAc)4 (Man)3 (Asn)1,G00015,(Gal)2 (GlcNAc)4 (LFuc)1 (Man)3 (Neu5Ac)2 (Asn)1,G00018,16,N_linked_Glycan_synthesis,-0.0634616508320733
+M_22,0.714296601836969,1.0,Glycine_Glycine-OUT,Glycine,C00037,Glycine-OUT,C00000,2,Serine_metabolism,-0.0609507806577516
+M_107,0.766044998449105,1.0,Glucose-6-phosphate_UDP-N-acetylglucosamine,Glucose-6-phosphate,C00668,UDP-N-acetylglucosamine,C00043,13,Hyaluronic_acid_synthesis,0.04930889538926259
+M_65,0.767700101172213,1.0,Argininosuccinate_Arginine + Fumarate,Argininosuccinate,C03406,Arginine + Fumarate,C00062+C00122,10,Urea_cycle,-0.04921644414142737
+M_126,0.788202199500666,1.0,(Gal)1 (GlcNAc)1 (Man)1 (Ser/Thr)1_(Gal)1 (GlcNAc)1 (Man)1 (Neu5Ac)1 (Ser/Thr)1,(Gal)1 (GlcNAc)1 (Man)1 (Ser/Thr)1,G13084,(Gal)1 (GlcNAc)1 (Man)1 (Neu5Ac)1 (Ser/Thr)1,G13085,17,O_linked_Glycan_synthesis,-0.044695406717421914
+M_48,0.795350682232652,1.0,Glutamate_Glutamine,Glutamate,C00025,Glutamine,C00064,8,Glutamate_metabolism,0.04293628535400907
+M_78,0.821302573311477,1.0,Lactate_Lactate_out,Lactate,C00256,Lactate_out,C00000,12,Transporters,-0.03733268711132891
+M_130,0.821348729322015,1.0,(Gal)2 (GlcA)1 (Xyl)1 (Ser)1_Chondroitin,(Gal)2 (GlcA)1 (Xyl)1 (Ser)1,G00157,Chondroitin,C00401,18,Sialic_acid_synthesis,0.037408078550070584
+M_43,0.845865038600263,1.0,Histidine_B-Alanine,Histidine,C00135,B-Alanine,C00099,6,Beta_Alanine_metabolism,-0.032287333791516395
+M_118,0.849458903473368,1.0,Dolichyl phosphate_Dolichyl phosphate D-mannose,Dolichyl phosphate,C00110,Dolichyl phosphate D-mannose,C03862,16,N_linked_Glycan_synthesis,-0.03172008866912569
+M_106,0.884445366490386,1.0,Glucose_Glucose-6-phosphate,Glucose,C00267,Glucose-6-phosphate,C00668,13,Hyaluronic_acid_synthesis,-0.02414389845933877
+M_3,0.887738369008917,1.0,G3P_3PD,G3P,C00118,3PD,C00197,1,Glycolysis_TCA_cycle,-0.023428816618035888
+M_96,0.906269907521443,1.0,Valine_in_Valine,Valine_in,C00000,Valine,C00183,12,Transporters,-0.01968871936771978
+M_97,0.92984547458922,1.0,Isoleucine_in_Isoleucine,Isoleucine_in,C00000,Isoleucine,C00407,12,Transporters,-0.0148719549577456
+M_64,0.946028114350568,1.0,Arginine_Putrescine,Arginine,C00062,Putrescine,C00134,10,Urea_cycle,-0.01123983149918765

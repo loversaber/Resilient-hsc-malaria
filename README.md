@@ -6,7 +6,7 @@ Georgiou C, Liu Q, Bruno F, Mai C, Tissot F, Fan X, Gonzalez-Anton S, Birch F,
 Mukhopadhyay D, Kinston SJ, Chabra S, Sergi C, van Gastel N, Malanchi I,
 Wilson NK, Duffy KR, Pospori C, Blagborough AM, Göttgens B, Luis TC, Lo Celso C.
 *Rare Hematopoietic Stem Cells resilient to infection-induced stress sense yet
-withstand inflammation.* **Blood**, 2026. DOI: 
+withstand inflammation.* **Blood**, 2026. DOI: [10.1182/blood.2025032368](https://doi.org/10.1182/blood.2025032368)
 
 Preprint: bioRxiv, DOI [10.1101/2025.04.09.647965](https://doi.org/10.1101/2025.04.09.647965)
 
@@ -32,8 +32,6 @@ analysis compares three groups.
 The code covers Figure 4, Figure 5A, and Supplemental Figure 5A and 5B. Panels
 that come from flow cytometry are not in this repository, because they were
 analysed and plotted in other software, as the paper describes.
-The numbered notebooks for Figure 4E, Figure 4I left and Supplemental Figure 5B
-will be added.
 
 ## Data availability
 
@@ -52,7 +50,9 @@ notebooks/
   02_biotin_groups.ipynb            index sorting values, Biotin groups, Figure 4A and 4B
   03_umap_cell_cycle.ipynb          normalisation, UMAP, cell cycle, Figure 4C and 4D
   04_differential_expression.ipynb  Figure 4F to 4H
+  04b_dot_plots.ipynb               Figure 4E, Supplemental Figure 5B
   05_gene_scores.ipynb              Figure 4I right, Figure 5A, Supplemental Figure 5A
+  06_metabolic_flux.ipynb           Figure 4I left
 scripts/       steps that run outside the notebooks
 data/          cell metadata, gene lists, and the results of the external steps
 results/       tables that the notebooks write
@@ -63,8 +63,7 @@ work/          large intermediate objects, not tracked by git
 ```
 
 `archive/Fig4_organised_v3.ipynb` is an earlier working version and does not run
-from top to bottom. The numbered notebooks
-replace it for the panels that they cover.
+from top to bottom. The numbered notebooks replace it.
 
 ## How to run
 
@@ -80,7 +79,7 @@ for n in notebooks/0*.ipynb; do
 done
 ```
 
-Run 01 and then 02 first. Notebooks 03 to 05 only need the output of 02, and can
+Run 01 and then 02 first. Notebooks 03 to 06 only need the output of 02, and can
 run in any order. All paths are relative to the repository root.
 
 **1. Quality control.** Keeps 175 of 288 wells, with 55414 genes. The thresholds
@@ -105,6 +104,8 @@ resolution of 0.6, all with `random_state=0`.
 
 **5. Gene scores.** `sc.tl.score_genes`, and the hscScore model.
 
+**6. Metabolic flux.** scFEA, a likelihood ratio test, and Cohen's d.
+
 ## Panel map
 
 | Panel | Notebook | What it shows |
@@ -113,16 +114,16 @@ resolution of 0.6, all with `random_state=0`.
 | 4B | 02 | violin plots of Biotin BV421 and EPCR PE from index sorting. The input table holds all 173 cells, and the plot shows the three groups |
 | 4C | 03 | UMAP of the 165 cells |
 | 4D | 03 | cell cycle phase proportions |
-| 4E | to be added | dot plot of the top genes per group |
+| 4E | 04b | dot plot of the top 20 genes per group, each group against the other two |
 | 4F | 04 | volcano plot, Biotin-Hi Infected against Biotin-Hi Control |
 | 4G | 04 | Gene Ontology bar plot, from the genes upregulated in 4F |
 | 4H | 04 | volcano plot, Biotin-Hi Infected against Biotin-Lo Infected |
-| 4I left | to be added | metabolic flux, glycolysis and TCA cycle |
+| 4I left | 06 | metabolic flux, glycolysis and TCA cycle |
 | 4I right | 05 | OXPHOS gene score |
 | 4J | not in this repository | MitoSOX Red flow cytometry |
 | 5A | 05 | MHC Class II core enrichment gene score, 122 Biotin-Hi cells |
 | S5A | 05 | HSC score and Repopulation score |
-| S5B | to be added | dot plot with more genes per group than Figure 4E |
+| S5B | 04b | dot plot of the top 50 genes per group |
 
 ## Statistical settings
 
@@ -137,6 +138,19 @@ These describe the tests that the analysis uses.
 - Figure 4F, a gene is called differentially expressed when the adjusted p-value
   is below 0.05 and the absolute log2 fold change is above 1.5.
 - Figure 4H, the same rule with the adjusted p-value below 0.1.
+- Figure 4I left, a likelihood ratio test on the flux of each metabolic module.
+  The dashed lines mark a p-value of 0.05 and a Cohen's d of 0.15 in either
+  direction. The labelled points are the TCA cycle modules beyond both
+  thresholds. These p-values are not corrected for multiple testing, and no TCA
+  cycle module has an adjusted p-value below 0.05.
+
+## The cell set used for Figure 4I left
+
+Figure 4I left uses all 173 cells that have a Biotin label, and not the 165 cells
+of the other panels. The test compares 122 Biotin-Hi cells (58 control and 64
+infected) with 51 Biotin-Lo cells (8 control and 43 infected). The input to scFEA
+is the raw counts of its metabolic genes, without normalisation for sequencing
+depth.
 
 ## Steps that run outside the notebooks
 
@@ -145,6 +159,8 @@ The results of these steps are in `data/`, so the notebooks run without them.
 | Step | Script | Environment | Result |
 |---|---|---|---|
 | [hscScore](https://github.com/fionahamey/hscScore) model | `scripts/hscscore_calculate.py` | Python 3.6, scikit-learn 0.21.3 | `data/hscscore_result.csv` |
+| [scFEA](https://github.com/changwn/scFEA) metabolic flux | `scripts/run_scfea.sh` | scFEA's own | `data/scfea/Flux.csv` |
+| Likelihood ratio test on the flux modules | `scripts/lr_test_flux.R` | R 4.0.5, Seurat 4.1.1 | `data/scfea/LR_test_SLAM_metab_HI_vs_LO.csv` |
 | Gene Ontology enrichment | [Enrichr](https://maayanlab.cloud/Enrichr/) website | | `data/enrichr_GO_BP_2025_HI_vs_HC_up.txt` |
 
 `scripts/make_cell_metadata.py` records how `data/cell_metadata.csv` was derived
@@ -172,12 +188,14 @@ leaves out the Biotin-Lo Control cells. The MHC Class II score is computed in th
 
 A UMAP embedding does not reproduce exactly across software versions, even with
 a fixed random seed. For that reason the coordinates are provided as a file, and
-Figure 4C is drawn from the file rather than from a fresh computation.
+Figure 4C is drawn from the file rather than from a fresh computation. scFEA
+trains a neural network, so its flux table is provided for the same reason.
 
-With the versions in `envs/analysis.yml`, the five notebooks run from the raw counts
+With the versions in `envs/analysis.yml`, the seven notebooks run from the raw counts
 and reproduce the result tables of the original analysis: the same cells, groups
 and variable genes, the same UMAP coordinates, and the same differential
-expression and gene score statistics. The hscScore step was checked separately.
+expression, gene score and flux statistics. The hscScore step and the likelihood
+ratio test were checked separately. scFEA was not run again.
 
 The notebooks run under Python 3.11, and the R code runs inside them through
 `rpy2` and the `%%R` cell magic. The versions are in `envs/analysis.yml`.
