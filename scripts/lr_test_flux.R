@@ -1,12 +1,9 @@
-###############################################
 # Likelihood ratio test on scFEA flux, Biotin-Hi against Biotin-Lo.
 # usage: Rscript scripts/lr_test_flux.R FLUX.csv METADATA.csv OUTDIR/
 # Uses Seurat 4 (FindMarkers, test.use = "LR").
 options(warn=-1)
 library(Seurat)
 
-###############################################
-# params
 args = commandArgs(trailingOnly = TRUE)
 input_flux = args[1]
 input_metadata = args[2]
@@ -15,8 +12,6 @@ test_condition = "HI"
 ctrl_condition = "LO"
 outname_prefix = "LR_test"
 
-###############################################
-# Load data
 print("!Input Flux file:")
 flux = read.csv(input_flux,row.names=1)
 df = as.data.frame(t(flux))
@@ -25,8 +20,6 @@ df.filt = df[which(width>=1e-6),]
 print("!Input metadata:")
 cell_meta = read.csv(input_metadata,row.names=1)
 
-###############################################
-# Create object
 obj = CreateSeuratObject(counts = df.filt, meta.data = cell_meta)
 
 Idents(obj) = 'celltype'
@@ -35,7 +28,6 @@ for (ct in setdiff(unique(obj$celltype),"Unassigned")){
   
   Idents(obj.tmp)='Condition'
   
-  # LR test
   if (length(unique(obj$dataset))==1){
     markers = FindMarkers(obj.tmp, ident.1=test_condition, ident.2=ctrl_condition,
                           test.use = "LR",
